@@ -20,5 +20,5 @@ The advancement is here: https://github.com/davidusb-geek/emhass-add-on
 ### Packaging, HA integration, testing
 - [x] <s>EMHASS hass been tested in Home Assistan Core. It need to be tested on Home Assistant Operating System and Home Assistant Container.</s>
 - [x] <s>Create an EMHASS add-on for even easier installation on Home Assistant Operating System and Home Assistant Supervised.</s>
-- [ ] Package everything in a docker container.
-- [ ] Improve testing to be used with no running hass instance.
+- [x] <s>Improve testing to be used with no running hass instance.</s>
+- [x] <s>Package everything in a docker container.</s> (Done in the add-on)
