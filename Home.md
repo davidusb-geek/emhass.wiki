@@ -1,7 +1,7 @@
 Welcome to the emhass wiki!
 
 This is the TODO list.
-The current work in progress is the creatin of an Add-On for Home Assistant OS users. 
+The current work in progress is the creation of an Add-On for Home Assistant OS users. 
 The advancement is here: https://github.com/davidusb-geek/emhass-add-on
 
 ## TODO
