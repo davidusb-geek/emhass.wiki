@@ -13,6 +13,7 @@ The advancement is here: https://github.com/davidusb-geek/emhass-add-on
 - [ ] Implement an energy management with a Model Predictive Control approach. Consider implementing the receiding horizon approach.
 - [ ] Introduce the modeling of constraints during optimization for a thermal energy storage.
 - [ ] Add elasticity to LP formulation in case on infeasible solution.
+- [ ] Add total energy constraint for each deferrable load.
 - [ ] Support for functioning hour period for each deferrable load.
 - [ ] Add simple graphics explaining what is this?
 - [ ] Expand use case, add battery, test EV as battery with P_discharge=0
