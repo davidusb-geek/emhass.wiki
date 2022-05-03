@@ -9,9 +9,18 @@ The advancement is here: https://github.com/davidusb-geek/emhass-add-on
 - [x] <s>Create a plotting script to visualize the optimization results.</s>
 - [x] <s>Propose multiple types of cost functions: profit maximization, self-consumption maximization, etc
 - [x] <s>Integrate the possibility of variable tariffs, for purshasing and selling energy to the grid.</s>
+- [x] <s>Support for list of inverters, see: get_power_from_weather in forecast class.</s>
 - [ ] Implement an energy management with a Model Predictive Control approach. Consider implementing the receiding horizon approach.
 - [ ] Introduce the modeling of constraints during optimization for a thermal energy storage.
 - [ ] Add elasticity to LP formulation in case on infeasible solution.
+- [ ] Support for functioning hour period for each deferrable load.
+- [ ] Add simple graphics explaining what is this?
+- [ ] Expand use case, add battery, test EV as battery with P_discharge=0
+- [ ] Battery SOC should be an input. For now only SOCinit=SOCend simulations are implemented
+- [ ] Support for EVs.
+- [ ] Support for virtual batteries.
+- [ ] Let the user choose the type of mount: TEMPERATURE_MODEL_PARAMETERS['sapm']
+
 ### Related to forecasting improvement
 - [x] <s>Define the type of forecast that should be used from the configuration file.</s>
 - [x] <s>Move get_load_unit_cost from optimization to forecast class: define forecast methods for load and PV production prices.</s>
