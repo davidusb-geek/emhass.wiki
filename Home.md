@@ -21,6 +21,7 @@ The advancement is here: https://github.com/davidusb-geek/emhass-add-on
 - [ ] Support for EVs.
 - [ ] Support for virtual batteries.
 - [ ] Let the user choose the type of mount: TEMPERATURE_MODEL_PARAMETERS['sapm']
+- [ ] Add a web server app to run the complete module. This will be the webserver used in the add-on. Separate usage in standalone mode in docker container or in HA add-on mode.
 
 ### Related to forecasting improvement
 - [x] <s>Define the type of forecast that should be used from the configuration file.</s>
@@ -32,3 +33,4 @@ The advancement is here: https://github.com/davidusb-geek/emhass-add-on
 - [x] <s>Create an EMHASS add-on for even easier installation on Home Assistant Operating System and Home Assistant Supervised.</s>
 - [x] <s>Improve testing to be used with no running hass instance.</s>
 - [x] <s>Package everything in a docker container.</s> (Done in the add-on)
+- [ ] Package as a docker container with a new Dockerfile simpler than in the add-on
