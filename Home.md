@@ -1,6 +1,6 @@
 Welcome to the emhass wiki!
 
-This is the radmap of this project.
+This is the roadmap of this project.
 The Add-On for Home Assistant OS users: https://github.com/davidusb-geek/emhass-add-on
 
 ## TODO
