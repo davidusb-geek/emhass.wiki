@@ -1,8 +1,7 @@
 Welcome to the emhass wiki!
 
-This is the TODO list.
-The current work in progress is the creation of an Add-On for Home Assistant OS users. 
-The advancement is here: https://github.com/davidusb-geek/emhass-add-on
+This is the radmap of this project.
+The Add-On for Home Assistant OS users: https://github.com/davidusb-geek/emhass-add-on
 
 ## TODO
 ### New functionalities
@@ -28,9 +27,12 @@ The advancement is here: https://github.com/davidusb-geek/emhass-add-on
 - [x] <s>Move get_load_unit_cost from optimization to forecast class: define forecast methods for load and PV production prices.</s>
 - [ ] Improve load forecasting using a time series forecast algorithm. Some tests were made with fbprophet but results are not completly satisfactory. The model needs some regressors for more accuracy.
 - [ ] Test with LTSM with or without Autoencoders.
+- [ ] Add simple integration of current/now values for PV and load forecast. This is important for MPC applications with high optimization frequencies. The new forecast can be computed using a mixed one-observation presistnace model and the forecasted values from the current method. This can be the equation for this:
+<img src="https://render.githubusercontent.com/render/math?math=P^{mix}_{PV} = \alpha \hat{P}_{PV}(k) + \beta P_{PV}(k-1)">
+
 ### Packaging, HA integration, testing
 - [x] <s>EMHASS hass been tested in Home Assistan Core. It need to be tested on Home Assistant Operating System and Home Assistant Container.</s>
 - [x] <s>Create an EMHASS add-on for even easier installation on Home Assistant Operating System and Home Assistant Supervised.</s>
 - [x] <s>Improve testing to be used with no running hass instance.</s>
 - [x] <s>Package everything in a docker container.</s> (Done in the add-on)
-- [ ] Package as a docker container with a new Dockerfile simpler than in the add-on
+- [x] <s>Package as a docker container with a new Dockerfile simpler than in the add-on</s>
