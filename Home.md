@@ -27,7 +27,7 @@ The Add-On for Home Assistant OS users: https://github.com/davidusb-geek/emhass-
 - [x] <s>Move get_load_unit_cost from optimization to forecast class: define forecast methods for load and PV production prices.</s>
 - [ ] Improve load forecasting using a time series forecast algorithm. Some tests were made with fbprophet but results are not completly satisfactory. The model needs some regressors for more accuracy.
 - [ ] Test with LTSM with or without Autoencoders.
-- [ ] Add simple integration of current/now values for PV and load forecast. This is important for MPC applications with high optimization frequencies. The new forecast can be computed using a mixed one-observation presistnace model and the forecasted values from the current method. This can be the equation for this: $P^{mix}_{PV} = \alpha \hat{P}_{PV}(k) + \beta P_{PV}(k-1)$
+- [x] Add simple integration of current/now values for PV and load forecast. This is important for MPC applications with high optimization frequencies. The new forecast can be computed using a mixed one-observation presistnace model and the forecasted values from the current method. This can be the equation for this: $P^{mix}_{PV} = \alpha \hat{P}_{PV}(k) + \beta P_{PV}(k-1)$
 
 ### Packaging, HA integration, testing
 - [x] <s>EMHASS hass been tested in Home Assistan Core. It need to be tested on Home Assistant Operating System and Home Assistant Container.</s>
