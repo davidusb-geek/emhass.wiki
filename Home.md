@@ -18,10 +18,8 @@ The Add-On for Home Assistant OS users: https://github.com/davidusb-geek/emhass-
 - [ ] Support for virtual batteries.
 - [ ] Add elasticity to LP formulation in case on infeasible solution.
 - [ ] Support for functioning hour period for each deferrable load.
-- [ ] Add simple graphics explaining what is this?
+- [x] Add simple graphics explaining what is this?
 - [ ] Expand use case, add battery, test EV as battery with P_discharge=0
-- [ ] Support for EVs.
-- [ ] Support for virtual batteries.
 - [ ] Let the user choose the type of mount: TEMPERATURE_MODEL_PARAMETERS['sapm']
 
 ### Related to forecasting improvement
