@@ -13,7 +13,7 @@ The Add-On for Home Assistant OS users: https://github.com/davidusb-geek/emhass-
 - [x] <s>Add total energy constraint for each deferrable load</s>.
 - [x] <s>Battery SOC should be an input. For now only SOCinit=SOCend simulations are implemented</s>
 - [x] <s>Add a web server app to run the complete module. This will be the webserver used in the add-on. Separate usage in standalone mode in docker container or in HA add-on mode</s>.
-- [ ] Introduce the modeling of constraints during optimization for a thermal energy storage (see Peter Pflaum Thesis).
+- [ ] Introduce the modeling of constraints during optimization for a thermal energy storage (see Peter Pflaum Thesis or Langer et al paper https://arxiv.org/pdf/2009.02349v2.pdf).
 - [ ] Support for EVs (see Peter Pflaum Thesis).
 - [ ] Support for virtual batteries.
 - [ ] Add elasticity to LP formulation in case on infeasible solution.
