@@ -13,12 +13,12 @@ The Add-On for Home Assistant OS users: https://github.com/davidusb-geek/emhass-
 - [x] <s>Add total energy constraint for each deferrable load</s>.
 - [x] <s>Battery SOC should be an input. For now only SOCinit=SOCend simulations are implemented</s>
 - [x] <s>Add a web server app to run the complete module. This will be the webserver used in the add-on. Separate usage in standalone mode in docker container or in HA add-on mode</s>.
+- [x] <s>Add simple graphics explaining what is this?</s>
 - [ ] Introduce the modeling of constraints during optimization for a thermal energy storage (see Peter Pflaum Thesis or Langer et al paper https://arxiv.org/pdf/2009.02349v2.pdf).
 - [ ] Support for EVs (see Peter Pflaum Thesis).
 - [ ] Support for virtual batteries.
 - [ ] Add elasticity to LP formulation in case on infeasible solution.
 - [ ] Support for functioning hour period for each deferrable load.
-- [x] <s>Add simple graphics explaining what is this?</s>
 - [ ] Expand use case, add battery, test EV as battery with P_discharge=0
 - [ ] Let the user choose the type of mount: TEMPERATURE_MODEL_PARAMETERS['sapm']
 
@@ -33,5 +33,5 @@ The Add-On for Home Assistant OS users: https://github.com/davidusb-geek/emhass-
 - [x] <s>EMHASS hass been tested in Home Assistan Core. It need to be tested on Home Assistant Operating System and Home Assistant Container.</s>
 - [x] <s>Create an EMHASS add-on for even easier installation on Home Assistant Operating System and Home Assistant Supervised.</s>
 - [x] <s>Improve testing to be used with no running hass instance.</s>
-- [x] <s>Package everything in a docker container.</s> (Done in the add-on)
+- [x] <s>Package everything in a docker container.</s>
 - [x] <s>Package as a docker container with a new Dockerfile simpler than in the add-on</s>
