@@ -1,7 +1,8 @@
 Welcome to the emhass wiki!
 
 This is the roadmap of this project.
-The Add-On for Home Assistant OS users: https://github.com/davidusb-geek/emhass-add-on
+
+The Add-On for Home Assistant OS users is available here: https://github.com/davidusb-geek/emhass-add-on
 
 ## TODO
 ### New functionalities
@@ -27,14 +28,15 @@ The Add-On for Home Assistant OS users: https://github.com/davidusb-geek/emhass-
 - [ ] Add additional weights to cost functions
 
 ### Refactoring
-- [ ] Change to cvxpy instead of Pulp. It is more efficient and better maintained, support more functionalities and allows for direct matrix modeling.
+- [ ] Change to `cvxpy` instead of `pulp`. It is more efficient and better maintained, support more functionalities and allows for direct matrix modeling.
+- [ ] Refactor the webui, switch to `streamlit`.
 
 ### Related to forecasting improvement
 - [x] <s>Define the type of forecast that should be used from the configuration file.</s>
 - [x] <s>Move get_load_unit_cost from optimization to forecast class: define forecast methods for load and PV production prices.</s>
 - [x] <s>Add simple integration of current/now values for PV and load forecast. This is important for MPC applications with high optimization frequencies. The new forecast can be computed using a mixed one-observation presistnace model and the forecasted values from the current method. This can be the equation for this: $P^{mix}_{PV} = \alpha \hat{P}_{PV}(k) + \beta P_{PV}(k-1)$</s>
+- [x] <s>Test with LTSM with or without Autoencoders.</s> This was tested using `darts` and `pycaret`, but in the end these modules dependencies are too complex to handles and the resulting containers are too big in size (GB's!).
 - [ ] Improve load forecasting using a time series forecast algorithm. Some tests were made with fbprophet but results are not completly satisfactory. The model needs some regressors for more accuracy.
-- [ ] Test with LTSM with or without Autoencoders.
 
 ### Packaging, HA integration, testing
 - [x] <s>EMHASS hass been tested in Home Assistant Core. It need to be tested on Home Assistant Operating System and Home Assistant Container.</s>
