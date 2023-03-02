@@ -14,13 +14,20 @@ The Add-On for Home Assistant OS users: https://github.com/davidusb-geek/emhass-
 - [x] <s>Battery SOC should be an input. For now only SOCinit=SOCend simulations are implemented</s>
 - [x] <s>Add a web server app to run the complete module. This will be the webserver used in the add-on. Separate usage in standalone mode in docker container or in HA add-on mode</s>.
 - [x] <s>Add simple graphics explaining what is this?</s>
-- [ ] Introduce the modeling of constraints during optimization for a thermal energy storage (see Peter Pflaum Thesis or Langer et al paper https://arxiv.org/pdf/2009.02349v2.pdf).
+- [x] Expand use case, add battery, test EV as battery with P_discharge=0
+- [ ] Introduce the modeling of constraints during optimization for a thermal energy storage (see Peter Pflaum Thesis: http://www.theses.fr/2017GREAT006).
 - [ ] Support for EVs (see Peter Pflaum Thesis).
-- [ ] Support for virtual batteries.
+- [ ] Support modeling of a heat pump. See: Langer et al paper https://arxiv.org/pdf/2009.02349v2.pdf
+- [ ] Support V2H and V2G scenarios. See: https://www.sciencedirect.com/science/article/pii/S0306261921014586#s0010
 - [ ] Add elasticity to LP formulation in case on infeasible solution.
 - [ ] Support for functioning hour period for each deferrable load.
-- [ ] Expand use case, add battery, test EV as battery with P_discharge=0
 - [ ] Let the user choose the type of mount: TEMPERATURE_MODEL_PARAMETERS['sapm']
+- [ ] Add constraint to limit the number of battery cycles
+- [ ] Allow custom names in published data
+- [ ] Add additional weights to cost functions
+
+### Refactoring
+- [ ] Change to cvxpy instead of Pulp. It is more efficient and better maintained, support more functionalities and allows for direct matrix modeling.
 
 ### Related to forecasting improvement
 - [x] <s>Define the type of forecast that should be used from the configuration file.</s>
@@ -30,7 +37,7 @@ The Add-On for Home Assistant OS users: https://github.com/davidusb-geek/emhass-
 - [ ] Test with LTSM with or without Autoencoders.
 
 ### Packaging, HA integration, testing
-- [x] <s>EMHASS hass been tested in Home Assistan Core. It need to be tested on Home Assistant Operating System and Home Assistant Container.</s>
+- [x] <s>EMHASS hass been tested in Home Assistant Core. It need to be tested on Home Assistant Operating System and Home Assistant Container.</s>
 - [x] <s>Create an EMHASS add-on for even easier installation on Home Assistant Operating System and Home Assistant Supervised.</s>
 - [x] <s>Improve testing to be used with no running hass instance.</s>
 - [x] <s>Package everything in a docker container.</s>
