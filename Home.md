@@ -15,7 +15,8 @@ The Add-On for Home Assistant OS users is available here: https://github.com/dav
 - [x] <s>Battery SOC should be an input. For now only SOCinit=SOCend simulations are implemented</s>
 - [x] <s>Add a web server app to run the complete module. This will be the webserver used in the add-on. Separate usage in standalone mode in docker container or in HA add-on mode</s>.
 - [x] <s>Add simple graphics explaining what is this?</s>
-- [x] Expand use case, add battery, test EV as battery with P_discharge=0
+- [x] <s>Expand use case, add battery, test EV as battery with P_discharge=0</s>
+- [x] <s>Allow custom names in published data</s>
 - [ ] Introduce the modeling of constraints during optimization for a thermal energy storage (see Peter Pflaum Thesis: http://www.theses.fr/2017GREAT006).
 - [ ] Support for EVs (see Peter Pflaum Thesis).
 - [ ] Support modeling of a heat pump. See: Langer et al paper https://arxiv.org/pdf/2009.02349v2.pdf
@@ -24,7 +25,6 @@ The Add-On for Home Assistant OS users is available here: https://github.com/dav
 - [ ] Support for functioning hour period for each deferrable load.
 - [ ] Let the user choose the type of mount: TEMPERATURE_MODEL_PARAMETERS['sapm']
 - [ ] Add constraint to limit the number of battery cycles
-- [ ] Allow custom names in published data
 - [ ] Add additional weights to cost functions
 
 ### Refactoring
