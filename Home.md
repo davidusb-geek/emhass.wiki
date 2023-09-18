@@ -5,7 +5,15 @@ This is the roadmap of this project.
 The Add-On for Home Assistant OS users is available here: https://github.com/davidusb-geek/emhass-add-on
 
 ## TODO
-### New functionalities
+### New functionalities- [ ] Introduce the modeling of constraints during optimization for a thermal energy storage (see Peter Pflaum Thesis: http://www.theses.fr/2017GREAT006).
+- [ ] Support for EVs (see Peter Pflaum Thesis).
+- [ ] Support modeling of a heat pump. See: Langer et al paper https://arxiv.org/pdf/2009.02349v2.pdf
+- [ ] Support V2H and V2G scenarios. See: https://www.sciencedirect.com/science/article/pii/S0306261921014586#s0010
+- [ ] Add elasticity to LP formulation in case on infeasible solution.
+- [ ] Support for functioning hour period for each deferrable load.
+- [ ] Let the user choose the type of mount: TEMPERATURE_MODEL_PARAMETERS['sapm']
+- [ ] Add constraint to limit the number of battery cycles
+- [ ] Add additional weights to cost functions
 - [x] <s>Create a plotting script to visualize the optimization results.</s>
 - [x] <s>Propose multiple types of cost functions: profit maximization, self-consumption maximization, etc
 - [x] <s>Integrate the possibility of variable tariffs, for purshasing and selling energy to the grid.</s>
@@ -17,15 +25,6 @@ The Add-On for Home Assistant OS users is available here: https://github.com/dav
 - [x] <s>Add simple graphics explaining what is this?</s>
 - [x] <s>Expand use case, add battery, test EV as battery with P_discharge=0</s>
 - [x] <s>Allow custom names in published data</s>
-- [ ] Introduce the modeling of constraints during optimization for a thermal energy storage (see Peter Pflaum Thesis: http://www.theses.fr/2017GREAT006).
-- [ ] Support for EVs (see Peter Pflaum Thesis).
-- [ ] Support modeling of a heat pump. See: Langer et al paper https://arxiv.org/pdf/2009.02349v2.pdf
-- [ ] Support V2H and V2G scenarios. See: https://www.sciencedirect.com/science/article/pii/S0306261921014586#s0010
-- [ ] Add elasticity to LP formulation in case on infeasible solution.
-- [ ] Support for functioning hour period for each deferrable load.
-- [ ] Let the user choose the type of mount: TEMPERATURE_MODEL_PARAMETERS['sapm']
-- [ ] Add constraint to limit the number of battery cycles
-- [ ] Add additional weights to cost functions
 
 ### Refactoring
 - [ ] Change to `cvxpy` instead of `pulp`. It is more efficient and better maintained, support more functionalities and allows for direct matrix modeling.
