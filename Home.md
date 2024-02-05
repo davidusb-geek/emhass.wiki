@@ -5,7 +5,8 @@ This is the roadmap of this project.
 The Add-On for Home Assistant OS users is available here: https://github.com/davidusb-geek/emhass-add-on
 
 ## TODO
-### New functionalities- [ ] Introduce the modeling of constraints during optimization for a thermal energy storage (see Peter Pflaum Thesis: http://www.theses.fr/2017GREAT006).
+### New functionalities
+- [ ] Introduce the modeling of constraints during optimization for a thermal energy storage (see Peter Pflaum Thesis: http://www.theses.fr/2017GREAT006).
 - [ ] Support for EVs (see Peter Pflaum Thesis).
 - [ ] Support modeling of a heat pump. See: Langer et al paper https://arxiv.org/pdf/2009.02349v2.pdf
 - [ ] Support V2H and V2G scenarios. See: https://www.sciencedirect.com/science/article/pii/S0306261921014586#s0010
